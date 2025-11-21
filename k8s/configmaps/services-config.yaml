@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: services-config
+  namespace: default
+data:
+  # Service Ports
+  TRAVELER_PORT: "3001"
+  OWNER_PORT: "3002"
+  PROPERTY_PORT: "3003"
+  BOOKING_PORT: "3004"
+  AI_AGENT_PORT: "8000"
+
+  # Node Environment
+  NODE_ENV: "production"
